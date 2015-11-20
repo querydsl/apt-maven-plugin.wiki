@@ -1,6 +1,6 @@
-The apt-maven-plugin needs to be configured slightly differently if it is to be used with [m2e](http://eclipse.org/m2e/).
+The apt-maven-plugin needs to be configured slightly different if it is to be used with [m2e](http://eclipse.org/m2e/).
 
-The following example illustrates how to use plugin with Queydsl JPA.
+The following example illustrates how to use plugin with Querydsl JPA.
 
     <plugin>
         <groupId>com.mysema.maven</groupId>
