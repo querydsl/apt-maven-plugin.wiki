@@ -2,6 +2,7 @@ The apt-maven-plugin needs to be configured slightly different if it is to be us
 
 The following example illustrates how to use plugin with Querydsl JPA.
 
+```xml
     <plugin>
         <groupId>com.mysema.maven</groupId>
         <artifactId>apt-maven-plugin</artifactId>
@@ -31,6 +32,7 @@ The following example illustrates how to use plugin with Querydsl JPA.
                 </dependency>
             </dependencies>
         </plugin>
+```
 
 The querydsl-apt dependency contains the general apt logic of Querydsl and querydsl-jpa with the apt classifier contains the necessary JPA dependencies and the APT service descriptor for the JPAAnnotationProcessor.
 
