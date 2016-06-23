@@ -38,8 +38,8 @@ The querydsl-apt dependency contains the general apt logic of Querydsl and query
 
 ### Generated source folder
 
-You may need make sure that
-take a look at <http://stackoverflow.com/questions/7160006/m2e-and-having-maven-generated-source-folders-as-eclipse-source-folders>, where suggested solution is
+You may need make sure that generated source folder is added to Eclipse project `.classpath` for project to be without errors and warnings.
+Take a look at <http://stackoverflow.com/questions/7160006/m2e-and-having-maven-generated-source-folders-as-eclipse-source-folders>, where suggested solution is
 
 ```xml
 <plugin>
