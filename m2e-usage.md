@@ -2,6 +2,7 @@ The apt-maven-plugin needs to be configured slightly different if it is to be us
 
 The following example illustrates how to use plugin with Querydsl JPA.
 
+
 ```xml
 <plugin>
   <groupId>com.mysema.maven</groupId>
